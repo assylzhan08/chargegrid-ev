@@ -1,5 +1,5 @@
 # ChargeGrid: EV Charging Network & Maintenance Database
-CEN3007 Database Systems I (Fall 2026), Lab 3 final project. Squad XX.
+CEN3007 Database Systems I (Fall 2026), Lab 3 final project. Squad 01.
 
 MySQL 8 (InnoDB) database with 16 tables, 9 views, 9 stored procedures and 28 triggers,
 plus a Streamlit client that performs real CRUD and shows MySQL errors (1062, 1451, 1452, 3819, BR-xx).
